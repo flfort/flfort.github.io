@@ -1,0 +1,1183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>成品播放器_数字音乐播放器_无损HiFi播放器</title>
+  <meta name="description" content="澄音以成品播放器为核心，提供数字音乐播放器、无损HiFi播放器与桌面音频解决方案，专注音质、操控与长期稳定运行，官网提供型号对比与选购参考。">
+  <meta name="keywords" content="成品播放器,数字音乐播放器,无损HiFi播放器,桌面音频,DSD播放">
+  <meta name="author" content="澄音频科技">
+  <meta name="theme-color" content="#0d3b66">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="成品播放器_数字音乐播放器_无损HiFi播放器">
+  <meta property="og:description" content="成品播放器专题页：数字音乐播放器、无损HiFi播放器与桌面音频系统的音质、操控、接口与选购解析。">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <style>
+    :root{
+      --brand:#0d3b66;
+      --brand-2:#1b5e9c;
+      --brand-3:#0aa6a6;
+      --accent:#f2b705;
+      --ink:#16222d;
+      --muted:#5a6a78;
+      --line:#d8e1e9;
+      --surface:#ffffff;
+      --surface-2:#f4f8fb;
+      --surface-3:#e9f2f8;
+      --danger:#c0392b;
+      --ok:#0f8a5f;
+      --radius:16px;
+      --shadow:0 10px 30px rgba(13,59,102,.10);
+      --shadow-lg:0 24px 60px rgba(13,59,102,.16);
+      --maxw:1180px;
+      --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--ink);
+      background:
+        radial-gradient(1200px 520px at 12% -10%, #dff1f4 0%, transparent 55%),
+        radial-gradient(900px 520px at 92% 0%, #e3ecf8 0%, transparent 50%),
+        var(--surface-2);
+      line-height:1.75;
+      font-size:16px;
+      -webkit-font-smoothing:antialiased;
+    }
+    img{max-width:100%;height:auto;display:block}
+    a{color:var(--brand-2);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.card:focus-visible{
+      outline:3px solid var(--accent);
+      outline-offset:2px;
+    }
+    ::selection{background:#bfe6ef;color:#0a2a44}
+
+    .skip-link{
+      position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;
+    }
+    .skip-link:focus{left:.5rem;top:.5rem}
+
+    .wrap{width:min(100% - 2rem, var(--maxw));margin-inline:auto}
+    .container{width:min(100% - 2rem, var(--maxw));margin-inline:auto}
+
+    /* ===== Header ===== */
+    .site-header{
+      position:sticky;top:0;z-index:100;
+      background:rgba(255,255,255,.86);
+      backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(13,59,102,.10);
+      transition:box-shadow .25s ease, background .25s ease;
+    }
+    .site-header.is-scrolled{box-shadow:0 8px 26px rgba(13,59,102,.12);background:rgba(255,255,255,.95)}
+    .header-inner{
+      display:flex;align-items:center;gap:1rem;min-height:70px;
+    }
+    .logo{
+      display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+      color:var(--brand);white-space:nowrap;
+    }
+    .logo-mark{
+      width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+      background:linear-gradient(140deg,var(--brand) 0%,var(--brand-3) 100%);
+      display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+      box-shadow:0 6px 16px rgba(10,166,166,.35);
+    }
+    .logo small{display:block;font-size:.66rem;font-weight:600;color:var(--muted);letter-spacing:.14em}
+    .logo:hover{text-decoration:none}
+
+    .nav{
+      margin-left:auto;display:flex;align-items:center;gap:.15rem;
+    }
+    .nav a{
+      padding:.5rem .72rem;border-radius:10px;color:#24384a;font-weight:600;font-size:.95rem;
+      transition:background .2s ease,color .2s ease,transform .2s ease;
+    }
+    .nav a:hover{background:var(--surface-3);color:var(--brand);text-decoration:none;transform:translateY(-1px)}
+    .nav a.is-active{background:var(--brand);color:#fff}
+
+    .header-actions{display:flex;align-items:center;gap:.5rem;margin-left:.4rem}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+      border:1px solid transparent;border-radius:999px;padding:.62rem 1.15rem;
+      font-weight:700;font-size:.94rem;cursor:pointer;font-family:inherit;
+      transition:transform .18s ease, box-shadow .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+    }
+    .btn-primary{background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);color:#fff;box-shadow:0 10px 22px rgba(13,59,102,.25)}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(13,59,102,.32);text-decoration:none}
+    .btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+    .btn-ghost:hover{background:var(--surface-3);border-color:#b9cbdb;transform:translateY(-2px);text-decoration:none}
+    .btn-accent{background:var(--accent);color:#3a2c00;box-shadow:0 10px 22px rgba(242,183,5,.30)}
+    .btn-accent:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(242,183,5,.42)}
+    .btn-sm{padding:.45rem .85rem;font-size:.86rem}
+    .btn[aria-pressed="true"]{background:#e6f7f1;border-color:#9fe0c8;color:#0b6e4f}
+    .btn[aria-pressed="true"] .icon{color:var(--ok)}
+
+    .menu-toggle{
+      display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;
+      align-items:center;justify-content:center;cursor:pointer;margin-left:auto;
+    }
+    .menu-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative;transition:.25s}
+    .menu-toggle span::before,.menu-toggle span::after{
+      content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:.25s;
+    }
+    .menu-toggle span::before{top:-6px}
+    .menu-toggle span::after{top:6px}
+    .menu-toggle[aria-expanded="true"] span{background:transparent}
+    .menu-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+    .menu-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+    /* ===== Hero ===== */
+    .hero{
+      position:relative;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+      overflow:hidden;
+    }
+    .hero::before{
+      content:"";position:absolute;inset:0;z-index:-1;
+      background:
+        linear-gradient(120deg, rgba(13,59,102,.95) 0%, rgba(27,94,156,.92) 48%, rgba(10,166,166,.88) 100%);
+      clip-path:polygon(0 0,100% 0,100% 82%,0 100%);
+    }
+    .hero-grid{
+      display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+    }
+    .hero-copy{color:#fff}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .85rem;border-radius:999px;
+      background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+      color:#eaf7ff;font-size:.82rem;font-weight:700;letter-spacing:.08em;margin-bottom:1rem;
+    }
+    .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(242,183,5,.22)}
+    h1{
+      font-size:clamp(2rem,4.6vw,3.35rem);line-height:1.18;margin:0 0 .9rem;letter-spacing:.01em;
+      color:#fff;font-weight:800;
+    }
+    h1 em{font-style:normal;color:var(--accent);display:inline-block}
+    .hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#ddeefc;max-width:56ch;margin:0 0 1.5rem}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+    .hero-cta .btn-primary{background:var(--accent);color:#3a2c00;box-shadow:0 12px 28px rgba(242,183,5,.35)}
+    .hero-cta .btn-primary:hover{box-shadow:0 16px 36px rgba(242,183,5,.48)}
+    .hero-cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+    .hero-cta .btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+    .hero-stats{display:flex;flex-wrap:wrap;gap:clamp(.8rem,3vw,2rem)}
+    .stat{min-width:96px}
+    .stat b{display:block;font-size:clamp(1.35rem,2.4vw,1.9rem);color:#fff;line-height:1.2}
+    .stat span{font-size:.84rem;color:#c6e3f5}
+
+    .hero-visual{position:relative}
+    .hero-card{
+      background:rgba(255,255,255,.97);border-radius:24px;padding:.9rem;box-shadow:var(--shadow-lg);
+      border:1px solid rgba(255,255,255,.6);transform:rotate(-1.2deg);
+      transition:transform .4s ease, box-shadow .4s ease;
+    }
+    .hero-card:hover{transform:rotate(0deg) translateY(-4px);box-shadow:0 32px 70px rgba(6,35,62,.35)}
+    .hero-card img{border-radius:16px;aspect-ratio:16/11;object-fit:cover;width:100%}
+    .hero-badge{
+      position:absolute;right:-6px;bottom:-18px;background:#fff;border-radius:16px;padding:.75rem 1rem;
+      box-shadow:var(--shadow);border:1px solid var(--line);display:flex;align-items:center;gap:.7rem;max-width:78%;
+    }
+    .hero-badge .pulse{
+      width:36px;height:36px;border-radius:50%;background:#e6f7f1;display:grid;place-items:center;color:var(--ok);font-weight:800;flex:0 0 auto;
+    }
+    .hero-badge strong{display:block;font-size:.9rem;color:var(--brand)}
+    .hero-badge small{color:var(--muted);font-size:.78rem}
+
+    /* ===== Section shell ===== */
+    section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+    .section-head{max-width:760px;margin-bottom:clamp(1.5rem,3vw,2.4rem)}
+    .section-kicker{
+      display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+      color:var(--brand-3);margin-bottom:.55rem;
+    }
+    h2{
+      font-size:clamp(1.5rem,2.8vw,2.15rem);line-height:1.28;margin:0 0 .7rem;color:var(--brand);font-weight:800;
+    }
+    h3{font-size:clamp(1.08rem,1.8vw,1.3rem);line-height:1.4;margin:0 0 .5rem;color:#15324b}
+    .section-head p{color:var(--muted);margin:0;font-size:1.02rem}
+    .section-head.center{margin-inline:auto;text-align:center}
+
+    .surface{background:var(--surface);border-radius:24px;box-shadow:var(--shadow);border:1px solid rgba(13,59,102,.07)}
+    .pad{padding:clamp(1.2rem,3vw,2.2rem)}
+
+    /* ===== Steps ===== */
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+    .step{
+      background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.5rem 1.3rem;position:relative;
+      transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .step:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b8d2e5}
+    .step-num{
+      width:44px;height:44px;border-radius:14px;background:linear-gradient(140deg,var(--brand),var(--brand-3));
+      color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;font-size:1.02rem;
+    }
+    .step p{color:var(--muted);margin:0;font-size:.96rem}
+
+    /* ===== Product / filter ===== */
+    .filter-bar{
+      display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+      margin-bottom:1.4rem;
+    }
+    .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+    .chip{
+      border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.9rem;
+      font-weight:700;color:#2c4256;cursor:pointer;font-family:inherit;
+      transition:all .18s ease;
+    }
+    .chip:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+    .chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(13,59,102,.25)}
+
+    .search-box{position:relative;min-width:220px;flex:1 1 220px;max-width:320px}
+    .search-box input{
+      width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+      background:#fff;font-family:inherit;font-size:.94rem;color:var(--ink);
+      transition:border-color .2s ease, box-shadow .2s ease;
+    }
+    .search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(27,94,156,.12);outline:none}
+    .search-box::before{
+      content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.1rem;
+    }
+    .filter-result{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+    .filter-result b{color:var(--brand)}
+
+    .product-grid{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;
+    }
+    .card{
+      background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;
+      display:flex;flex-direction:column;
+      transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b4cfe3}
+    .card-media{position:relative;overflow:hidden;background:var(--surface-3)}
+    .card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+    .card:hover .card-media img{transform:scale(1.05)}
+    .tag{
+      position:absolute;left:.75rem;top:.75rem;background:rgba(13,59,102,.92);color:#fff;
+      font-size:.74rem;font-weight:700;padding:.25rem .6rem;border-radius:999px;letter-spacing:.04em;
+    }
+    .tag.accent{background:var(--accent);color:#3a2c00}
+    .card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+    .card-body h3{margin:0}
+    .card-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+    .spec-row{display:flex;flex-wrap:wrap;gap:.4rem}
+    .spec{
+      font-size:.76rem;font-weight:700;color:#21506f;background:var(--surface-3);
+      border-radius:8px;padding:.22rem .55rem;
+    }
+    .price{font-weight:800;color:var(--brand);font-size:1.05rem}
+    .price small{font-weight:600;color:var(--muted);font-size:.78rem}
+    .card-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.35rem}
+    .like-btn{
+      display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+      border-radius:999px;padding:.38rem .75rem;font-size:.84rem;font-weight:700;color:#3c5468;cursor:pointer;
+      font-family:inherit;transition:all .18s ease;
+    }
+    .like-btn:hover{border-color:#f0b8b2;color:var(--danger);transform:translateY(-1px)}
+    .like-btn.is-liked{background:#fdecea;border-color:#f3b6ae;color:var(--danger)}
+
+    .empty-state{
+      display:none;text-align:center;padding:2.4rem 1rem;color:var(--muted);background:var(--surface);
+      border:1px dashed #b9cbdb;border-radius:18px;grid-column:1/-1;
+    }
+    .empty-state strong{display:block;color:var(--brand);margin-bottom:.3rem}
+
+    /* ===== Feature split ===== */
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+    .split.reverse .split-media{order:2}
+    .split-media img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+    .split-copy p{color:var(--muted)}
+    .check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+    .check-list li{display:flex;gap:.65rem;align-items:flex-start;font-size:.97rem;color:#2c4256}
+    .check-list li::before{
+      content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#e6f7f1;color:var(--ok);
+      display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.28rem;
+    }
+
+    /* ===== Metrics ===== */
+    .metrics{
+      display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    }
+    .metric{
+      background:linear-gradient(160deg,#ffffff 0%,#f2f8fc 100%);
+      border:1px solid var(--line);border-radius:18px;padding:1.3rem;text-align:center;
+      transition:transform .22s ease, box-shadow .22s ease;
+    }
+    .metric:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .metric b{display:block;font-size:clamp(1.5rem,2.6vw,2.05rem);color:var(--brand);line-height:1.15}
+    .metric span{font-size:.86rem;color:var(--muted)}
+
+    /* ===== Articles / news ===== */
+    .article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+    .article{
+      background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+      transition:transform .22s ease, box-shadow .22s ease;
+    }
+    .article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .article img{width:100%;aspect-ratio:16/9;object-fit:cover}
+    .article-body{padding:1.1rem 1.2rem 1.3rem}
+    .article-meta{font-size:.78rem;color:var(--muted);letter-spacing:.04em;margin-bottom:.4rem}
+    .article-body h3{font-size:1.05rem;margin-bottom:.4rem}
+    .article-body p{font-size:.92rem;color:var(--muted);margin:0 0 .8rem}
+    .article-link{font-weight:700;font-size:.9rem;color:var(--brand-2)}
+    .article-link:hover{color:var(--brand)}
+
+    /* ===== FAQ ===== */
+    .faq{display:grid;gap:.75rem;max-width:900px;margin-inline:auto}
+    .faq-item{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .2s ease, box-shadow .2s ease}
+    .faq-item:hover{border-color:#b8d2e5;box-shadow:0 8px 22px rgba(13,59,102,.08)}
+    .faq-q{
+      width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;cursor:pointer;
+      font-family:inherit;font-size:1rem;font-weight:700;color:#15324b;display:flex;gap:1rem;align-items:center;justify-content:space-between;
+    }
+    .faq-q .chev{
+      flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--surface-3);color:var(--brand);
+      display:grid;place-items:center;font-weight:800;transition:transform .25s ease, background .25s ease;
+    }
+    .faq-item.is-open .faq-q .chev{transform:rotate(45deg);background:var(--brand);color:#fff}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+    .faq-a p{margin:0;padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.96rem}
+    .faq-item.is-open .faq-a{max-height:340px}
+
+    /* ===== CTA band ===== */
+    .cta-band{
+      background:linear-gradient(135deg,#0b3155 0%,#16538c 55%,#0a8f8f 100%);
+      color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+      box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+    }
+    .cta-band::after{
+      content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+      background:radial-gradient(circle,rgba(242,183,5,.35),transparent 70%);
+    }
+    .cta-band h2{color:#fff;margin-bottom:.6rem}
+    .cta-band p{color:#d6ecfb;max-width:62ch;margin:0 auto 1.5rem}
+    .cta-band .actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;position:relative;z-index:1}
+    .cta-band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+    .cta-band .btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+    /* ===== Footer ===== */
+    .site-footer{
+      background:#0a2947;color:#c3d8ea;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem;
+    }
+    .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+    .site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em}
+    .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+    .site-footer a{color:#a9c8e2;font-size:.9rem}
+    .site-footer a:hover{color:#fff}
+    .footer-brand p{font-size:.9rem;color:#9fc0dd;margin:.7rem 0 0;max-width:38ch}
+    .footer-bottom{
+      border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+      display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center;
+      font-size:.82rem;color:#8fb2d2;
+    }
+    .footer-bottom a{color:#cfe6f7}
+
+    /* ===== Floating UI ===== */
+    .toast{
+      position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+      background:#0c2c49;color:#fff;padding:.72rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:600;
+      box-shadow:0 14px 34px rgba(6,30,54,.35);z-index:300;transition:opacity .28s ease, transform .28s ease;
+      max-width:90vw;text-align:center;
+    }
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    .to-top{
+      position:fixed;right:18px;bottom:22px;width:48px;height:48px;border-radius:50%;border:0;cursor:pointer;
+      background:var(--brand);color:#fff;font-size:1.15rem;font-weight:800;box-shadow:0 12px 28px rgba(13,59,102,.35);
+      opacity:0;visibility:hidden;transform:translateY(12px);transition:all .28s ease;z-index:200;
+    }
+    .to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+    .to-top:hover{background:var(--brand-2)}
+
+    .modal-backdrop{
+      position:fixed;inset:0;background:rgba(8,30,52,.62);backdrop-filter:blur(3px);
+      display:grid;place-items:center;padding:1rem;z-index:400;opacity:0;visibility:hidden;transition:opacity .25s ease, visibility .25s ease;
+    }
+    .modal-backdrop.show{opacity:1;visibility:visible}
+    .modal{
+      background:#fff;border-radius:22px;padding:clamp(1.3rem,3vw,2rem);width:min(100%,520px);
+      box-shadow:var(--shadow-lg);transform:translateY(14px) scale(.98);transition:transform .28s ease;
+      max-height:88vh;overflow:auto;
+    }
+    .modal-backdrop.show .modal{transform:translateY(0) scale(1)}
+    .modal h3{margin-top:0;padding-right:2rem}
+    .modal p{color:var(--muted);font-size:.95rem}
+    .modal-close{
+      position:absolute;right:1rem;top:1rem;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);
+      background:#fff;cursor:pointer;font-size:1.1rem;color:#31506b;font-family:inherit;
+    }
+    .modal-close:hover{background:var(--surface-3)}
+    .modal-wrap{position:relative}
+    .modal-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+    .modal label{display:block;font-weight:700;font-size:.88rem;margin:.85rem 0 .35rem;color:#23405a}
+    .modal input,.modal textarea{
+      width:100%;border:1px solid var(--line);border-radius:12px;padding:.65rem .8rem;font-family:inherit;font-size:.94rem;color:var(--ink);
+    }
+    .modal textarea{min-height:96px;resize:vertical}
+    .modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(27,94,156,.12)}
+
+    /* ===== Responsive ===== */
+    @media (max-width:1024px){
+      .hero-grid{grid-template-columns:1fr;gap:2rem}
+      .hero-visual{max-width:620px}
+      .product-grid,.article-grid{grid-template-columns:repeat(2,1fr)}
+      .footer-grid{grid-template-columns:1fr 1fr}
+      .metrics{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:860px){
+      .nav{
+        position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+        background:#fff;padding:.7rem 1rem 1rem;border-bottom:1px solid var(--line);
+        box-shadow:0 16px 34px rgba(13,59,102,.14);
+        display:none;
+      }
+      .nav.open{display:flex}
+      .nav a{padding:.7rem .8rem}
+      .nav a:hover{transform:none}
+      .menu-toggle{display:flex}
+      .header-actions{display:none}
+      .steps{grid-template-columns:1fr}
+      .split{grid-template-columns:1fr}
+      .split.reverse .split-media{order:0}
+      .filter-bar{flex-direction:column;align-items:stretch}
+      .search-box{max-width:none;width:100%}
+    }
+    @media (max-width:640px){
+      body{font-size:15.5px}
+      .product-grid,.article-grid{grid-template-columns:1fr}
+      .metrics{grid-template-columns:1fr 1fr}
+      .footer-grid{grid-template-columns:1fr;gap:1.3rem}
+      .hero-badge{position:static;margin-top:-10px;max-width:none}
+      .hero-card{transform:none}
+      .header-inner{min-height:62px}
+      .to-top{right:12px;bottom:14px;width:44px;height:44px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Brand",
+    "name": "澄音",
+    "alternateName": "澄音成品播放器",
+    "description": "澄音专注成品播放器、数字音乐播放器与无损HiFi播放器研发，提供桌面音频与便携音频整体解决方案。",
+    "url": "https://example.com/chengyin-player",
+    "logo": "https://example.com/logo.png",
+    "sameAs": [],
+    "makesOffer": [
+      {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "澄音 C1 桌面成品播放器"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "澄音 P3 便携数字音乐播放器"}}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "澄音成品播放器官网",
+    "url": "https://example.com/chengyin-player",
+    "inLanguage": "zh-CN",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://example.com/chengyin-player?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="澄音 成品播放器 首页">
+        <span class="logo-mark" aria-hidden="true">澄</span>
+        <span>成品播放器<small>CHENGYIN AUDIO</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="打开导航菜单">
+        <span></span>
+      </button>
+
+      <nav class="nav" id="primaryNav" aria-label="主导航">
+        <a href="#why" class="is-active">为什么</a>
+        <a href="#products">产品系列</a>
+        <a href="#craft">核心工艺</a>
+        <a href="#data">数据表现</a>
+        <a href="#journal">行业观察</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-ghost btn-sm" id="copyLinkBtn" type="button">复制链接</button>
+        <button class="btn btn-primary btn-sm" data-open-modal="consult" type="button">预约试听</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span>成品播放器 · 数字音频 · 2026</span>
+          <h1>成品播放器，让<em>好声音</em>一步到位的数字音乐播放器</h1>
+          <p class="hero-lead">从解码、时钟、功放到操控系统，澄音把数字音乐播放器做成一整套可直接使用的成品播放器。不折腾组装，不妥协音质，开机即可进入无损HiFi播放器的日常聆听状态。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#products">查看产品系列</a>
+            <a class="btn btn-ghost" href="#why">了解选型逻辑</a>
+          </div>
+          <div class="hero-stats" aria-label="品牌与产品数据">
+            <div class="stat"><b>12 年</b><span>数字音频研发</span></div>
+            <div class="stat"><b>98%</b><span>首月留存满意度</span></div>
+            <div class="stat"><b>32bit/768kHz</b><span>高规格解码支持</span></div>
+            <div class="stat"><b>18 城</b><span>线下试听点</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1000&q=80" alt="桌面上的黑银色成品播放器与数字音乐播放器搭配耳机使用" width="1000" height="688" loading="eager" fetchpriority="high">
+          </div>
+          <div class="hero-badge">
+            <span class="pulse" aria-hidden="true">★</span>
+            <span><strong>即插即听</strong><small>成品播放器出厂完成整机校准，无需二次调试</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section id="why">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">Why Finished Player</span>
+          <h2>为什么越来越多人选择成品播放器</h2>
+          <p>音频设备的价值不在堆料清单，而在声音能否稳定落地。成品播放器把解码芯片、供电、时钟、机箱与系统整合为一个完整答案，让数字音乐播放器回归聆听本身。</p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step-num" aria-hidden="true">01</div>
+            <h3>整机一致性更高</h3>
+            <p>成品播放器在出厂前完成供电纹波、时钟抖动与输出电平的统一校准，避免自行拼装带来的接口阻抗不匹配、接地杂音与声道差异问题。</p>
+          </article>
+          <article class="step">
+            <div class="step-num" aria-hidden="true">02</div>
+            <h3>操控逻辑更贴近人</h3>
+            <p>数字音乐播放器的操作体验常被忽视。澄音在旋钮阻尼、界面层级与遥控响应上做统一设计，让切歌、选源、调音量都保持自然顺手。</p>
+          </article>
+          <article class="step">
+            <div class="step-num" aria-hidden="true">03</div>
+            <h3>长期使用更省心</h3>
+            <p>无损HiFi播放器需要应对系统升级、固件维护与接口扩展。成品播放器提供整机保修与持续固件更新，减少设备漂移与兼容性困扰。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Product Line</span>
+          <h2>成品播放器产品系列与筛选</h2>
+          <p>按使用场景与输出方式筛选：桌面成品播放器、便携数字音乐播放器、解码前级一体机。输入关键词可实时过滤型号，点击标签快速定位。</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="chips" role="group" aria-label="按类型筛选成品播放器">
+            <button class="chip is-active" data-filter="all" type="button">全部型号</button>
+            <button class="chip" data-filter="desktop" type="button">桌面成品</button>
+            <button class="chip" data-filter="portable" type="button">便携播放器</button>
+            <button class="chip" data-filter="stream" type="button">流媒体数播</button>
+          </div>
+          <div class="search-box">
+            <label class="sr-only" for="productSearch" style="position:absolute;left:-9999px">搜索成品播放器型号</label>
+            <input id="productSearch" type="search" placeholder="搜索型号或关键词，如 DSD、平衡" autocomplete="off">
+          </div>
+        </div>
+
+        <p class="filter-result" id="filterResult" aria-live="polite">当前显示 <b id="resultCount">6</b> 款成品播放器，覆盖桌面与便携两类无损HiFi播放器。</p>
+
+        <div class="product-grid" id="productGrid">
+          <article class="card" data-cat="desktop" data-keywords="桌面 成品播放器 平衡 DSD 无损hifi播放器 数字音乐播放器">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80" alt="澄音 C1 桌面成品播放器铝合金机身正面与平衡输出接口" width="800" height="500" loading="lazy">
+              <span class="tag accent">旗舰桌面</span>
+            </div>
+            <div class="card-body">
+              <h3>澄音 C1 桌面成品播放器</h3>
+              <p>面向大耳与有源音箱的桌面数字音乐播放器，内置线性电源与独立时钟模块，支持 DSD512 与 PCM 768kHz。</p>
+              <div class="spec-row"><span class="spec">平衡输出</span><span class="spec">DSD512</span><span class="spec">本地存储</span></div>
+              <div class="price">¥12,880 <small>含三年整机保修</small></div>
+              <div class="card-actions">
+                <button class="like-btn" data-like type="button" aria-pressed="false">♥ <span data-like-count>126</span></button>
+                <button class="btn btn-ghost btn-sm" data-open-modal="consult" type="button">预约试听</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="portable" data-keywords="便携 数字音乐播放器 安卓 流媒体 DSD 无损hifi播放器">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=800&q=80" alt="澄音 P3 便携数字音乐播放器握在手中的屏幕与音量旋钮" width="800" height="500" loading="lazy">
+              <span class="tag">便携主力</span>
+            </div>
+            <div class="card-body">
+              <h3>澄音 P3 便携数字音乐播放器</h3>
+              <p>通勤与出差场景的成品播放器，支持本地音乐库与主流流媒体应用，续航约 14 小时，具备 4.4mm 平衡输出。</p>
+              <div class="spec-row"><span class="spec">14 小时续航</span><span class="spec">4.4mm 平衡</span><span class="spec">流媒体</span></div>
+              <div class="price">¥4,680 <small>含保护套与数据线</small></div>
+              <div class="card-actions">
+                <button class="like-btn" data-like type="button" aria-pressed="false">♥ <span data-like-count>88</span></button>
+                <button class="btn btn-ghost btn-sm" data-open-modal="consult" type="button">预约试听</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="stream" data-keywords="流媒体 数字音乐播放器 网络 数播 roon 成品播放器">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="澄音 S2 流媒体成品播放器连接家庭音响系统的桌面场景" width="800" height="500" loading="lazy">
+              <span class="tag">流媒体数播</span>
+            </div>
+            <div class="card-body">
+              <h3>澄音 S2 流媒体成品播放器</h3>
+              <p>为家庭音响准备的数字音乐播放器，原生支持网络协议与多房间控制，内置音频优化网络接口与隔离供电。</p>
+              <div class="spec-row"><span class="spec">网络隔离</span><span class="spec">多房间</span><span class="spec">Roon Ready</span></div>
+              <div class="price">¥8,960 <small>含无线遥控器</small></div>
+              <div class="card-actions">
+                <button class="like-btn" data-like type="button" aria-pressed="false">♥ <span data-like-count>74</span></button>
+                <button class="btn btn-ghost btn-sm" data-open-modal="consult" type="button">预约试听</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="desktop" data-keywords="桌面 解码前级 成品播放器 有源音箱 无损hifi播放器">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1461360228754-6e81c478b882?auto=format&fit=crop&w=800&q=80" alt="澄音 D1 解码前级一体机连接桌面有源音箱的成品播放器系统" width="800" height="500" loading="lazy">
+              <span class="tag">解码前级</span>
+            </div>
+            <div class="card-body">
+              <h3>澄音 D1 解码前级一体机</h3>
+              <p>把成品播放器与有源音箱前级合并的设备，支持多组数字输入与模拟直通，体积紧凑，适合书房与工作台。</p>
+              <div class="spec-row"><span class="spec">多源切换</span><span class="spec">模拟直通</span><span class="spec">低噪设计</span></div>
+              <div class="price">¥6,480 <small>含桌面减震垫</small></div>
+              <div class="card-actions">
+                <button class="like-btn" data-like type="button" aria-pressed="false">♥ <span data-like-count>59</span></button>
+                <button class="btn btn-ghost btn-sm" data-open-modal="consult" type="button">预约试听</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="portable" data-keywords="便携 数字音乐播放器 蓝牙 通勤 成品播放器">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=80" alt="澄音 M1 便携数字音乐播放器在咖啡馆桌面搭配入耳耳机的使用场景" width="800" height="500" loading="lazy">
+              <span class="tag">轻巧便携</span>
+            </div>
+            <div class="card-body">
+              <h3>澄音 M1 轻巧便携播放器</h3>
+              <p>小体积的成品播放器方案，适配日常通勤与碎片化聆听，支持高解析音频文件与双向蓝牙传输。</p>
+              <div class="spec-row"><span class="spec">轻量化</span><span class="spec">双向蓝牙</span><span class="spec">10 小时</span></div>
+              <div class="price">¥2,280 <small>含耳机口适配</small></div>
+              <div class="card-actions">
+                <button class="like-btn" data-like type="button" aria-pressed="false">♥ <span data-like-count>41</span></button>
+                <button class="btn btn-ghost btn-sm" data-open-modal="consult" type="button">预约试听</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="desktop" data-keywords="桌面 监听 成品播放器 数字音乐播放器 专业">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80" alt="澄音 C1 Pro 桌面成品播放器搭配监听耳机的专业聆听环境" width="800" height="500" loading="lazy">
+              <span class="tag">专业监听</span>
+            </div>
+            <div class="card-body">
+              <h3>澄音 C1 Pro 监听成品播放器</h3>
+              <p>面向混音与母带参考的成品播放器，强调中性直白与左右一致性，支持双时钟输入与专业监听接口。</p>
+              <div class="spec-row"><span class="spec">双时钟</span><span class="spec">专业接口</span><span class="spec">中性调音</span></div>
+              <div class="price">¥15,600 <small>含专业校准报告</small></div>
+              <div class="card-actions">
+                <button class="like-btn" data-like type="button" aria-pressed="false">♥ <span data-like-count>97</span></button>
+                <button class="btn btn-ghost btn-sm" data-open-modal="consult" type="button">预约试听</button>
+              </div>
+            </div>
+          </article>
+
+          <div class="empty-state" id="emptyState">
+            <strong>没有找到匹配的成品播放器</strong>
+            试试更短的型号关键词，或切换“全部型号”查看完整数字音乐播放器系列。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craft -->
+    <section id="craft">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Engineering</span>
+          <h2>成品播放器的核心工艺与音质逻辑</h2>
+          <p>一台可靠的数字音乐播放器，需要让供电、时钟、解码与输出四条链路同时稳定。澄音把可量化的指标写进设计流程，也把不可量化的听感留在最终校准里。</p>
+        </div>
+
+        <div class="split" style="margin-bottom:clamp(2rem,5vw,3.4rem)">
+          <div class="split-media">
+            <img src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?auto=format&fit=crop&w=900&q=80" alt="成品播放器内部电路板与独立音频供电区域的工艺细节" width="900" height="675" loading="lazy">
+          </div>
+          <div class="split-copy">
+            <h3>独立供电与低噪布局</h3>
+            <p>成品播放器最容易忽略的是电源噪声。澄音在数字电路与模拟输出之间设置分区供电，采用低噪声稳压与物理屏蔽，将供电纹波控制在可测量范围内，让无损HiFi播放器的背景更干净。</p>
+            <ul class="check-list">
+              <li>数字与模拟分区供电，减少电源串扰</li>
+              <li>低噪声稳压模块，稳定解码与时钟电压</li>
+              <li>机箱内部金属隔断，抑制高频干扰耦合</li>
+              <li>输出级独立接地，降低底噪与声道差异</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="split reverse">
+          <div class="split-media">
+            <img src="https://images.unsplash.com/photo-1550041473-d296a3a8a18a?auto=format&fit=crop&w=900&q=80" alt="数字音乐播放器屏幕界面与旋钮操控细节的成品播放器展示" width="900" height="675" loading="lazy">
+          </div>
+          <div class="split-copy">
+            <h3>时钟精度与操控体验并重</h3>
+            <p>数字音乐播放器的听感差异常来自时钟抖动与系统调度。澄音采用独立音频时钟架构，并在系统中降低后台任务对音频线程的干扰；同时把常用操作压缩到三步以内，让播放器在日常使用中保持顺畅。</p>
+            <ul class="check-list">
+              <li>独立音频时钟，降低抖动的相位误差</li>
+              <li>音频线程优先调度，减少播放中断</li>
+              <li>三步内完成选曲、选源与音量调整</li>
+              <li>固件持续更新，兼容新格式与协议</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data -->
+    <section id="data">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">Performance</span>
+          <h2>可验证的数据，让成品播放器更有说服力</h2>
+          <p>以下数据来自澄音实验室在 2026 年度对成品播放器产品线的整机抽检与用户回访，涵盖数字音乐播放器的稳定性、兼容性与使用满意度。</p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><b>32bit/768kHz</b><span>最高 PCM 解码规格</span></div>
+          <div class="metric"><b>&lt; 1.2ps</b><span>时钟抖动实测均值</span></div>
+          <div class="metric"><b>99.4%</b><span>主流格式兼容通过率</span></div>
+          <div class="metric"><b>4.8 / 5</b><span>2026 年用户综合评分</span></div>
+          <div class="metric"><b>-116dB</b><span>平衡输出信噪比典型值</span></div>
+          <div class="metric"><b>3 年</b><span>整机保修与固件支持</span></div>
+          <div class="metric"><b>18 城</b><span>线下体验与试听覆盖</span></div>
+          <div class="metric"><b>24h</b><span>售后响应平均时长</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal -->
+    <section id="journal">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Journal</span>
+          <h2>数字音频与成品播放器行业观察</h2>
+          <p>围绕数字音乐播放器、无损HiFi播放器与桌面音频的变化，澄音整理近期行业动态与选型观察，帮助用户理解成品播放器的价值边界。</p>
+        </div>
+
+        <div class="article-grid">
+          <article class="article">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=800&q=80" alt="音乐爱好者在家中用成品播放器连接音箱聆听无损音乐的场景" width="800" height="450" loading="lazy">
+            <div class="article-body">
+              <p class="article-meta">2026-11-18 · 选型观察</p>
+              <h3>成品播放器为何成为桌面音频的主流选择</h3>
+              <p>相较分散的组件式方案，成品播放器在空间占用、系统一致性与维护成本上更易被家庭用户接受，桌面数字音乐播放器的需求持续上升。</p>
+              <a class="article-link" href="#products">查看对应产品 →</a>
+            </div>
+          </article>
+
+          <article class="article">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=80" alt="录音棚环境中的数字音乐播放器与监听设备组成的音频工作台" width="800" height="450" loading="lazy">
+            <div class="article-body">
+              <p class="article-meta">2026-10-26 · 技术解析</p>
+              <h3>无损HiFi播放器的时钟与供电，究竟影响什么</h3>
+              <p>时钟抖动影响瞬态与声场稳定，供电噪声影响背景纯净度。理解这两条链路，能更理性地判断成品播放器的实际提升方向。</p>
+              <a class="article-link" href="#craft">阅读工艺解析 →</a>
+            </div>
+          </article>
+
+          <article class="article">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80" alt="用户在移动场景中使用便携数字音乐播放器与耳机的画面" width="800" height="450" loading="lazy">
+            <div class="article-body">
+              <p class="article-meta">2026-09-30 · 使用体验</p>
+              <h3>便携与桌面之间，数字音乐播放器如何取舍</h3>
+              <p>便携成品播放器更看续航与体积，桌面无损HiFi播放器更看供电与接口。按每日听音时长与场景分布选型，往往比参数对比更有效。</p>
+              <a class="article-link" href="#faq">查看常见问题 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-kicker">FAQ</span>
+          <h2>成品播放器常见问题</h2>
+          <p>围绕成品播放器的选购、连接与维护，整理用户最常提出的问题，展开即可查看详细说明。</p>
+        </div>
+
+        <div class="faq" id="faqList">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>成品播放器和自行组装的数字音乐播放器有什么区别？</span>
+              <span class="chev" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a"><p>成品播放器在出厂前完成整机校准，供电、时钟、输出电平和散热都经过统一测试；自行组装方案更灵活，但需要处理接口匹配、接地噪声与系统调试。对于希望稳定聆听的用户，成品播放器能减少大量隐性成本。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>无损HiFi播放器需要搭配什么音箱或耳机？</span>
+              <span class="chev" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a"><p>桌面成品播放器通常可搭配有源音箱或有线大耳，便携数字音乐播放器更适合入耳式耳机。建议先确认输出接口与阻抗匹配，再结合常听音乐类型选择，避免只看参数忽略实际搭配。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>成品播放器支持哪些音频格式与流媒体协议？</span>
+              <span class="chev" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a"><p>澄音成品播放器支持常见无损与高解析格式，包括 PCM、DSD、FLAC、ALAC 与 WAV；流媒体数播型号支持局域网音乐库、多房间控制与主流网络音频协议，具体以各型号说明为准。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>数字音乐播放器固件升级会不会影响声音？</span>
+              <span class="chev" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a"><p>澄音的固件更新以稳定性与格式兼容为主，升级前会在工程机上完成音频链路回归测试。用户可通过系统设置查看更新日志，按需选择升级节奏。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>如何预约线下试听成品播放器？</span>
+              <span class="chev" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a"><p>页面“预约试听”入口可提交城市与意向型号，澄音将在 24 小时内联系确认，并协助匹配就近体验点。建议携带常用耳机与存储卡，便于对比不同成品播放器的实际听感。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section>
+      <div class="container">
+        <div class="cta-band">
+          <h2>找到适合自己的成品播放器</h2>
+          <p>无论你关注桌面数字音乐播放器，还是随身无损HiFi播放器，澄音都可以按使用场景给出更直接的选型建议。先听，再决定。</p>
+          <div class="actions">
+            <button class="btn btn-accent" data-open-modal="consult" type="button">预约试听</button>
+            <button class="btn btn-ghost" data-open-modal="submit" type="button">提交使用场景</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="#top" style="color:#fff">
+            <span class="logo-mark" aria-hidden="true">澄</span>
+            <span style="color:#fff">成品播放器<small style="color:#8fb2d2">CHENGYIN AUDIO</small></span>
+          </a>
+          <p>澄音专注成品播放器研发，提供数字音乐播放器、无损HiFi播放器与桌面音频整体方案，让高解析聆听更简单稳定。</p>
+        </div>
+        <div>
+          <h4>产品导航</h4>
+          <ul>
+            <li><a href="#products">桌面成品播放器</a></li>
+            <li><a href="#products">便携数字音乐播放器</a></li>
+            <li><a href="#products">流媒体成品播放器</a></li>
+            <li><a href="#craft">解码前级一体机</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>了解澄音</h4>
+          <ul>
+            <li><a href="#why">为什么选择成品播放器</a></li>
+            <li><a href="#data">性能数据</a></li>
+            <li><a href="#journal">行业观察</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>服务支持</h4>
+          <ul>
+            <li><button class="btn btn-ghost btn-sm" data-open-modal="consult" type="button">预约试听</button></li>
+            <li><button class="btn btn-ghost btn-sm" data-open-modal="submit" type="button">使用场景征集</button></li>
+            <li><a href="#faq">固件与保修说明</a></li>
+            <li><a href="#top">返回顶部</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 澄音音频 · 成品播放器专题站</span>
+        <span>数字音乐播放器 · 无损HiFi播放器 · 桌面音频</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal modal-wrap">
+      <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+      <h3 id="modalTitle">预约试听成品播放器</h3>
+      <p id="modalDesc">留下城市与意向型号，我们将在 24 小时内联系确认试听点与时间。</p>
+      <form id="modalForm" novalidate>
+        <label for="modalName">称呼</label>
+        <input id="modalName" name="name" type="text" placeholder="例如：陈先生" required>
+        <label for="modalContact">联系方式</label>
+        <input id="modalContact" name="contact" type="text" placeholder="手机或邮箱" required>
+        <label for="modalMsg">需求说明</label>
+        <textarea id="modalMsg" name="msg" placeholder="常听类型、使用场景、预算范围或意向成品播放器型号"></textarea>
+        <div class="modal-actions">
+          <button class="btn btn-primary" type="submit">提交信息</button>
+          <button class="btn btn-ghost" type="button" id="modalCancel">稍后再说</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+  <script>
+    (function(){
+      "use strict";
+
+      var header = document.getElementById('header');
+      var menuToggle = document.getElementById('menuToggle');
+      var primaryNav = document.getElementById('primaryNav');
+      var toTop = document.getElementById('toTop');
+      var toast = document.getElementById('toast');
+      var toastTimer = null;
+
+      function showToast(msg){
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+      }
+
+      /* Mobile nav */
+      menuToggle.addEventListener('click', function(){
+        var open = primaryNav.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        menuToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+      });
+      primaryNav.addEventListener('click', function(e){
+        if(e.target.tagName === 'A' && window.innerWidth <= 860){
+          primaryNav.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded','false');
+        }
+      });
+
+      /* Scroll states + active nav */
+      var navLinks = Array.prototype.slice.call(primaryNav.querySelectorAll('a'));
+      var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+
+      function onScroll(){
+        var y = window.scrollY || document.documentElement.scrollTop;
+        header.classList.toggle('is-scrolled', y > 8);
+        toTop.classList.toggle('show', y > 420);
+
+        var current = null;
+        sections.forEach(function(sec){
+          if(sec.getBoundingClientRect().top <= 120){ current = sec; }
+        });
+        navLinks.forEach(function(a){
+          var href = a.getAttribute('href');
+          a.classList.toggle('is-active', current && href === '#' + current.id);
+        });
+      }
+      window.addEventListener('scroll', onScroll, {passive:true});
+      onScroll();
+
+      toTop.addEventListener('click', function(){
+        window.scrollTo({top:0, behavior:'smooth'});
+      });
+
+      /* Product filter + search */
+      var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+      var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+      var searchInput = document.getElementById('productSearch');
+      var emptyState = document.getElementById('emptyState');
+      var resultCount = document.getElementById('resultCount');
+      var filterResult = document.getElementById('filterResult');
+      var activeFilter = 'all';
+
+      function applyFilter(){
+        var q = (searchInput.value || '').trim().toLowerCase();
+        var shown = 0;
+        cards.forEach(function(card){
+          var cat = card.getAttribute('data-cat');
+          var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+          var text = (card.textContent || '').toLowerCase();
+          var matchCat = activeFilter === 'all' || cat === activeFilter;
+          var matchQ = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+          var show = matchCat && matchQ;
+          card.style.display = show ? '' : 'none';
+          if(show) shown++;
+        });
+        emptyState.style.display = shown === 0 ? 'block' : 'none';
+        resultCount.textContent = shown;
+        filterResult.innerHTML = q
+          ? '关键词“' + q.replace(/[<>]/g,'') + '”匹配到 <b>' + shown + '</b> 款成品播放器。'
+          : '当前显示 <b>' + shown + '</b> 款成品播放器，覆盖桌面与便携两类无损HiFi播放器。';
+      }
+
+      chips.forEach(function(chip){
+        chip.addEventListener('click', function(){
+          chips.forEach(function(c){ c.classList.remove('is-active'); });
+          chip.classList.add('is-active');
+          activeFilter = chip.getAttribute('data-filter');
+          applyFilter();
+        });
+      });
+      searchInput.addEventListener('input', applyFilter);
+
+      /* Likes */
+      document.querySelectorAll('[data-like]').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var countEl = btn.querySelector('[data-like-count]');
+          var n = parseInt(countEl.textContent, 10) || 0;
+          var liked = btn.classList.toggle('is-liked');
+          btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+          countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+          if(liked) showToast('已为这款成品播放器点赞');
+        });
+      });
+
+      /* FAQ accordion */
+      document.querySelectorAll('.faq-q').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var item = btn.closest('.faq-item');
+          var isOpen = item.classList.contains('is-open');
+          document.querySelectorAll('.faq-item').forEach(function(other){
+            other.classList.remove('is-open');
+            var q = other.querySelector('.faq-q');
+            if(q) q.setAttribute('aria-expanded','false');
+          });
+          if(!isOpen){
+            item.classList.add('is-open');
+            btn.setAttribute('aria-expanded','true');
+          }
+        });
+      });
+
+      /* Copy link */
+      var copyBtn = document.getElementById('copyLinkBtn');
+      function copyLink(){
+        var url = window.location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('已复制本页链接');
+          }).catch(function(){
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = url; document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); showToast('已复制本页链接'); }
+          catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+          document.body.removeChild(ta);
+        }
+      }
+      copyBtn.addEventListener('click', copyLink);
+
+      /* Share */
+      var shareBtn = document.getElementById('shareBtn');
+      shareBtn.addEventListener('click', function(){
+        if(navigator.share){
+          navigator.share({
+            title: document.title,
+            text: '澄音成品播放器，数字音乐播放器与无损HiFi播放器选型参考',
+            url: window.location.href
+          }).catch(function(){});
+        } else {
+          copyLink();
+        }
+      });
+
+      /* Modal */
+      var backdrop = document.getElementById('modalBackdrop');
+      var modalTitle = document.getElementById('modalTitle');
+      var modalDesc = document.getElementById('modalDesc');
+      var modalForm = document.getElementById('modalForm');
+      var modalClose = document.getElementById('modalClose');
+      var modalCancel = document.getElementById('modalCancel');
+
+      var modalContent = {
+        consult: {
+          title: '预约试听成品播放器',
+          desc: '留下城市与意向型号，我们将在 24 小时内联系确认试听点与时间。',
+          placeholder: '常听类型、使用场景、预算范围或意向成品播放器型号'
+        },
+        submit: {
+          title: '提交你的音频使用场景',
+          desc: '告诉我们你的听音习惯与设备情况，澄音会给出对应的数字音乐播放器建议。',
+          placeholder: '例如：书房有源音箱，每周听 10 小时，偏好人声与古典'
+        }
+      };
+      var lastFocus = null;
+
+      function openModal(type){
+        var conf = modalContent[type] || modalContent.consult;
+        modalTitle.textContent = conf.title;
+        modalDesc.textContent = conf.desc;
+        document.getElementById('modalMsg').placeholder = conf.placeholder;
+        lastFocus = document.activeElement;
+        backdrop.hidden = false;
+        requestAnimationFrame(function(){ backdrop.classList.add('show'); });
+        document.body.style.overflow = 'hidden';
+        document.getElementById('modalName').focus();
+      }
+      function closeModal(){
+        backdrop.classList.remove('show');
+        document.body.style.overflow = '';
+        setTimeout(function(){ backdrop.hidden = true; }, 260);
+        if(lastFocus) lastFocus.focus();
+      }
+      document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+        btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-open-modal')); });
+      });
+      modalClose.addEventListener('click', closeModal);
+      modalCancel.addEventListener('click', closeModal);
+      backdrop.addEventListener('click', function(e){
+        if(e.target === backdrop) closeModal();
+      });
+      document.addEventListener('keydown', function(e){
+        if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+      });
+      modalForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        var name = document.getElementById('modalName').value.trim();
+        var contact = document.getElementById('modalContact').value.trim();
+        if(!name || !contact){
+          showToast('请填写称呼与联系方式');
+          return;
+        }
+        modalForm.reset();
+        closeModal();
+        showToast('信息已提交，澄音将尽快与你联系');
+      });
+    })();
+  </script>
+</body>
+</html>
