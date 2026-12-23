@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>橙色TV官网_在线直播平台_节目观看入口</title>
+<meta name="description" content="橙色TV官网是橙色TV在线直播平台官方网站，提供频道直播、热播节目、精选片单与会员服务，多端同步观看体验更流畅。">
+<meta name="keywords" content="橙色TV官网,橙色TV,在线直播,直播平台,节目观看,会员服务">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="橙色TV官网 - 在线直播平台与节目观看入口">
+<meta property="og:description" content="橙色TV官网整合频道直播、热播节目与精选片单，支持多端同步观看。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f26522'/%3E%3Cpath d='M20 18h24a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V22a4 4 0 0 1 4-4z' fill='%23fff'/%3E%3Cpath d='M28 26l12 8-12 8z' fill='%23f26522'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#f26522;
+  --brand-dark:#c94a12;
+  --brand-light:#fff1e8;
+  --ink:#1b2430;
+  --ink-2:#43505f;
+  --ink-3:#6b7785;
+  --line:#e6e9ee;
+  --bg:#f7f9fc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,38,56,.08);
+  --shadow-lg:0 20px 48px rgba(24,38,56,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.28;font-weight:700}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #ffb27a;outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--ink)}
+.logo-mark{width:38px;height:38px;flex:none;border-radius:11px;background:linear-gradient(135deg,#ff8a3d,#e8510f);display:grid;place-items:center;box-shadow:0 6px 16px rgba(242,101,34,.32)}
+.logo-mark svg{width:22px;height:22px}
+.logo span em{font-style:normal;color:var(--brand)}
+.nav{margin-left:auto}
+.nav ul{display:flex;align-items:center;gap:.2rem}
+.nav a{display:block;padding:.5rem .82rem;border-radius:10px;font-size:.94rem;font-weight:600;color:var(--ink-2);transition:background .18s,color .18s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-input{
+  width:210px;max-width:46vw;padding:.5rem .8rem .5rem 2.2rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#fbfcfe;color:var(--ink);transition:border-color .18s,box-shadow .18s,width .2s;
+}
+.search-input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(242,101,34,.14);width:250px}
+.search-ico{position:absolute;left:.78rem;color:var(--ink-3);font-size:.95rem;pointer-events:none}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.42rem;
+  padding:.6rem 1.15rem;border-radius:999px;font-size:.93rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,#ff8438,#e9530c);color:#fff;box-shadow:0 8px 20px rgba(242,101,34,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,101,34,.36)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.42rem .55rem;cursor:pointer;color:var(--ink)}
+.burger span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;border-radius:2px;transition:.2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 600px at 12% -10%,#ffe8d8 0,rgba(255,255,255,0) 60%),
+             linear-gradient(160deg,#ffffff 0,#f6f9fd 55%,#eef3fa 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-6vw;top:-8vw;width:34vw;height:34vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(242,101,34,.16),rgba(242,101,34,0) 70%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;position:relative;z-index:1}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.32rem .85rem;border-radius:999px;
+  background:#fff;border:1px solid #ffd6bd;color:var(--brand-dark);font-size:.84rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(242,101,34,.1);margin-bottom:1rem;
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(242,101,34,.18);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3.05rem);letter-spacing:-.5px;margin-bottom:.8rem}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.2rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;max-width:520px;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow-lg);border:1px solid #fff}
+.hero-media::before{
+  content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:24px;
+  background:linear-gradient(135deg,rgba(242,101,34,.18),rgba(60,120,190,.14));z-index:-1;
+}
+.floating-card{
+  position:absolute;left:-10px;bottom:24px;background:#fff;border-radius:14px;padding:.7rem .9rem;
+  box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:.6rem;font-size:.84rem;font-weight:700;
+  border:1px solid var(--line);animation:float 5s ease-in-out infinite;
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.floating-card .dot{width:26px;height:26px;border-radius:9px;background:var(--brand-light);display:grid;place-items:center;color:var(--brand-dark)}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.sec-head{max-width:720px;margin-bottom:2rem}
+.sec-kicker{font-size:.82rem;font-weight:800;letter-spacing:2px;color:var(--brand);text-transform:uppercase;margin-bottom:.5rem}
+.sec-head h2{font-size:clamp(1.45rem,3vw,2.15rem);margin-bottom:.6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* feature cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;overflow:hidden;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#ffd0b4}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,#fff0e5,#ffe0cb);color:var(--brand-dark);margin-bottom:.9rem;
+}
+.card h3{font-size:1.1rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card .tagline{display:inline-block;margin-top:.9rem;font-size:.8rem;color:var(--brand-dark);font-weight:700}
+
+/* programs filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.filter{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s;font-family:inherit;
+}
+.filter:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(242,101,34,.26)}
+.program-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.15rem}
+.program{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.program:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.program .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef2f7}
+.program .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.program:hover .thumb img{transform:scale(1.06)}
+.program .live-tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(20,28,40,.78);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .55rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.program .live-tag.hot{background:linear-gradient(135deg,#ff6a3d,#e03e00)}
+.program-body{padding:1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.program-body h3{font-size:1rem}
+.program-body p{font-size:.86rem;color:var(--ink-3);margin:0;flex:1}
+.program-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--ink-3);margin-top:.4rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--brand-light);color:var(--brand-dark);
+  border:none;border-radius:999px;padding:.28rem .68rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  transition:transform .15s,background .18s,color .18s;font-family:inherit;
+}
+.like-btn:hover{transform:scale(1.06)}
+.like-btn.is-liked{background:var(--brand);color:#fff}
+.empty-hint{
+  display:none;padding:2rem;text-align:center;color:var(--ink-3);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* news list */
+.news-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:1.6rem}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#ffd0b4;transform:translateX(4px)}
+.news-item h3{font-size:1.05rem;margin-bottom:.35rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+.news-item .meta{display:flex;gap:.8rem;font-size:.8rem;color:var(--ink-3);margin-top:.6rem}
+.news-item .meta b{color:var(--brand-dark);font-weight:700}
+.aside-box{
+  background:linear-gradient(160deg,#1c2735,#233043);color:#e8eef6;border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-lg);position:sticky;top:92px;
+}
+.aside-box h3{font-size:1.08rem;margin-bottom:.8rem;color:#fff}
+.aside-box p{font-size:.9rem;color:#c2cddb}
+.aside-box ol{padding-left:1.1rem;color:#cfd9e5;font-size:.9rem}
+.aside-box ol li{margin-bottom:.5rem}
+.aside-box .aside-btn{width:100%;margin-top:1rem}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;transition:border-color .2s}
+.faq-item.is-open{border-color:#ffc9a6;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;text-align:left;
+  padding:1.05rem 1.25rem;background:none;border:none;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;font-family:inherit;transition:background .18s;
+}
+.faq-q:hover{background:#fff9f4}
+.faq-q .plus{flex:none;width:24px;height:24px;border-radius:8px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .2s}
+.faq-item.is-open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.25rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);padding-bottom:1.1rem;margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#f26522 0%,#ff8b45 45%,#ffb067 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;
+  grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;box-shadow:0 24px 50px rgba(242,101,34,.28);
+  position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;right:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.14)}
+.cta-band h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.6rem;position:relative;z-index:1}
+.cta-band p{color:rgba(255,255,255,.92);margin:0;position:relative;z-index:1}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem;position:relative;z-index:1}
+.cta-actions .btn{width:100%}
+.btn-light{background:#fff;color:var(--brand-dark)}
+.btn-light:hover{background:#fff7f1}
+.btn-outline-light{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn-outline-light:hover{background:rgba(255,255,255,.24)}
+
+/* footer */
+.site-footer{background:#161f2b;color:#aebbcb;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.9rem;color:#93a1b2;max-width:34ch}
+.footer-col h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.footer-col li{margin-bottom:.55rem}
+.footer-col a{font-size:.9rem;color:#aebbcb;transition:color .18s}
+.footer-col a:hover{color:#ff9a5a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8493a5;
+}
+.footer-bottom a{color:#8493a5}
+.footer-bottom a:hover{color:#ff9a5a}
+
+/* fab */
+.fab{
+  position:fixed;right:min(4vw,24px);bottom:24px;display:flex;flex-direction:column;gap:.6rem;z-index:70;
+}
+.fab button{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.05rem;
+  transition:transform .18s,box-shadow .18s,opacity .25s,background .18s;font-family:inherit;
+}
+.fab button:hover{transform:translateY(-3px);color:var(--brand-dark);border-color:#ffc9a6}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1c2735;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .program-grid{grid-template-columns:repeat(3,1fr)}
+  .news-layout{grid-template-columns:1fr}
+  .aside-box{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-input{width:170px}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:520px}
+  .nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem}
+  .nav a{padding:.72rem .8rem;border-radius:10px}
+  .header-inner{flex-wrap:wrap;position:relative}
+  .header-actions{order:3;width:100%;padding-bottom:.2rem;justify-content:space-between}
+  .search-wrap{flex:1}
+  .search-input{width:100%;max-width:none}
+  .search-input:focus{width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+  .program-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .floating-card{left:8px;bottom:12px}
+}
+@media (max-width:560px){
+  .program-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .hero-cta .btn{flex:1 1 100%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"橙色TV官网",
+  "alternateName":"橙色TV",
+  "url":"https://www.chengsetv.example/",
+  "description":"橙色TV官网是橙色TV在线直播平台官方网站，提供频道直播、热播节目、精选片单与会员服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"橙色TV",
+    "logo":{
+      "@type":"ImageObject",
+      "url":"https://www.chengsetv.example/logo.png"
+    }
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chengsetv.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="橙色TV官网首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none"><path d="M18 14h28a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z" fill="#fff"/><path d="M27 24l14 8-14 8V24z" fill="#f26522"/></svg>
+      </span>
+      <span>橙色<em>TV</em>官网</span>
+    </a>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#programs">热播频道</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-wrap">
+        <span class="search-ico" aria-hidden="true">🔍</span>
+        <label class="sr-only" for="siteSearch">搜索橙色TV节目</label>
+        <input class="search-input" id="siteSearch" type="search" placeholder="搜索节目或频道" autocomplete="off">
+      </div>
+      <button class="btn btn-primary" type="button" id="openAppBtn">立即观看</button>
+      <button class="burger" type="button" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>橙色TV官网 · 在线直播平台</span>
+        <h1 id="heroTitle">橙色TV官网，让<em>直播与好节目</em>触手可及</h1>
+        <p class="hero-lead">橙色TV官网汇聚新闻、体育、影视、少儿与生活频道，直播信号稳定、换台顺滑，节目回看随时补上。一个账号，电视、手机、平板与网页端同步观看，让好内容不错过。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#programs">浏览热播频道</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>180+</b><span>覆盖频道与栏目</span></div>
+          <div class="stat"><b>720P/1080P</b><span>多清晰度自适应</span></div>
+          <div class="stat"><b>7×24</b><span>全天候直播服务</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1100&q=70" alt="橙色TV官网直播平台在客厅电视与移动端同步播放节目" width="1100" height="700" loading="eager">
+        <div class="floating-card"><span class="dot" aria-hidden="true">▶</span>正在直播 · 城市新闻现场</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="alt" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">Platform Features</div>
+        <h2 id="featuresTitle">橙色TV官网的六个核心体验</h2>
+        <p>从打开页面到进入直播只需要几秒钟。橙色TV官网围绕清晰度、稳定性与内容组织做减法和优化，让每一次观看都更省心。</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">📡</div>
+          <h3>低延迟直播接入</h3>
+          <p>橙色TV采用多线路智能调度，实时直播画面延迟更低。遇到网络波动时会自动切换备用线路，减少卡顿与花屏，体育赛事与新闻现场都能跟得上节奏。</p>
+          <span class="tagline">多线路 · 自动切换</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>精选节目片单</h3>
+          <p>频道太多不知道看什么？橙色TV官网按影视、综艺、纪录、少儿、生活等维度整理片单，编辑与算法共同推荐，把热度与口碑兼顾的内容放在更靠前的位置。</p>
+          <span class="tagline">编辑推荐 · 智能排序</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端同步观看</h3>
+          <p>网页端、移动端与电视端使用同一个账号，收藏、观看记录与订阅频道实时同步。在客厅没看完的节目，出门后用手机可以继续播放，进度不会丢失。</p>
+          <span class="tagline">账号互通 · 进度同步</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>节目回看与预约</h3>
+          <p>错过的新闻直播与赛事直播可随时回看，喜欢的栏目支持开播提醒。预约成功后橙色TV会在开播前提示，让重要场次不再因时间冲突而错过。</p>
+          <span class="tagline">回看 · 开播提醒</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>稳定与隐私保护</h3>
+          <p>橙色TV官网采用全链路加密传输，账号信息与观看偏好数据经过严格管理，不额外授权敏感权限也能正常观看，网页端无需下载即可使用。</p>
+          <span class="tagline">加密传输 · 最小授权</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>社区互动与反馈</h3>
+          <p>节目页面提供点赞、收藏与评论反馈渠道，观众对清晰度、字幕与播放体验的建议会进入运营处理流程，橙色TV持续迭代让问题有回应。</p>
+          <span class="tagline">点赞 · 反馈闭环</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">Live Channels</div>
+        <h2 id="programsTitle">橙色TV热播频道与精选节目</h2>
+        <p>按分类快速筛选想看的频道内容，点击爱心可以为你喜欢的频道点赞，点赞数会实时更新。搜索框也支持按名称过滤。</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="节目分类筛选">
+        <button class="filter is-active" type="button" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter" type="button" data-filter="news" role="tab" aria-selected="false">新闻资讯</button>
+        <button class="filter" type="button" data-filter="sport" role="tab" aria-selected="false">体育赛事</button>
+        <button class="filter" type="button" data-filter="movie" role="tab" aria-selected="false">影视剧场</button>
+        <button class="filter" type="button" data-filter="life" role="tab" aria-selected="false">生活少儿</button>
+      </div>
+
+      <div class="program-grid" id="programGrid">
+        <article class="program reveal" data-cat="news" data-name="橙色新闻速递 城市新闻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=70" alt="橙色TV官网橙色新闻速递频道直播间画面" width="800" height="500" loading="lazy">
+            <span class="live-tag hot">直播中</span>
+          </div>
+          <div class="program-body">
+            <h3>橙色新闻速递</h3>
+            <p>整点新闻与突发事件追踪，现场连线与深度解读并重，适合通勤与午间快速了解时局。</p>
+            <div class="program-meta">
+              <span>新闻资讯</span>
+              <button class="like-btn" type="button" aria-label="为橙色新闻速递点赞">♥ <b>1286</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program reveal" data-cat="sport" data-name="越位时刻 体育赛事直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="橙色TV体育赛事直播越位时刻节目画面" width="800" height="500" loading="lazy">
+            <span class="live-tag hot">直播中</span>
+          </div>
+          <div class="program-body">
+            <h3>越位时刻</h3>
+            <p>足球赛事直播与赛后战术复盘，解说团队带来多机位画面与数据统计，赛后集锦即时上线。</p>
+            <div class="program-meta">
+              <span>体育赛事</span>
+              <button class="like-btn" type="button" aria-label="为越位时刻点赞">♥ <b>2043</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program reveal" data-cat="movie" data-name="午夜剧场 影视剧场电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="橙色TV午夜剧场影视频道电影播放场景" width="800" height="500" loading="lazy">
+            <span class="live-tag">回看在线</span>
+          </div>
+          <div class="program-body">
+            <h3>午夜剧场</h3>
+            <p>每晚精选院线电影与口碑剧集，配字幕与片单导览，支持回看断点续播，适合睡前慢慢看。</p>
+            <div class="program-meta">
+              <span>影视剧场</span>
+              <button class="like-btn" type="button" aria-label="为午夜剧场点赞">♥ <b>1712</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program reveal" data-cat="life" data-name="小橘子厨房 生活少儿栏目">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="橙色TV小橘子厨房生活栏目烹饪节目画面" width="800" height="500" loading="lazy">
+            <span class="live-tag">直播中</span>
+          </div>
+          <div class="program-body">
+            <h3>小橘子厨房</h3>
+            <p>家常菜与节气食谱教学，步骤拆解清晰，兼顾亲子烹饪与营养搭配，适合全家一起动手。</p>
+            <div class="program-meta">
+              <span>生活少儿</span>
+              <button class="like-btn" type="button" aria-label="为小橘子厨房点赞">♥ <b>986</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program reveal" data-cat="news" data-name="城市观察 深度新闻栏目">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="橙色TV城市观察深度栏目城市夜景画面" width="800" height="500" loading="lazy">
+            <span class="live-tag">回看在线</span>
+          </div>
+          <div class="program-body">
+            <h3>城市观察</h3>
+            <p>聚焦城市更新、交通与社区议题的深度报道，每期一个话题，用镜头与数据讲清来龙去脉。</p>
+            <div class="program-meta">
+              <span>新闻资讯</span>
+              <button class="like-btn" type="button" aria-label="为城市观察点赞">♥ <b>754</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program reveal" data-cat="sport" data-name="球场之外 体育人物访谈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=800&q=70" alt="橙色TV球场之外体育人物访谈节目录制现场" width="800" height="500" loading="lazy">
+            <span class="live-tag">预约开放</span>
+          </div>
+          <div class="program-body">
+            <h3>球场之外</h3>
+            <p>走近运动员与教练的训练日常，聊伤病、复盘与心态调整，看见成绩之外的坚持与选择。</p>
+            <div class="program-meta">
+              <span>体育赛事</span>
+              <button class="like-btn" type="button" aria-label="为球场之外点赞">♥ <b>1105</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program reveal" data-cat="movie" data-name="光影收藏馆 纪录影视解说">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="橙色TV光影收藏馆影视解说节目电影胶片画面" width="800" height="500" loading="lazy">
+            <span class="live-tag">回看在线</span>
+          </div>
+          <div class="program-body">
+            <h3>光影收藏馆</h3>
+            <p>以电影史与经典镜头为线索，一集讲透一部作品，适合影迷收藏与反复回看。</p>
+            <div class="program-meta">
+              <span>影视剧场</span>
+              <button class="like-btn" type="button" aria-label="为光影收藏馆点赞">♥ <b>1387</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="program reveal" data-cat="life" data-name="小小探索家 少儿科普动画">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="橙色TV小小探索家少儿科普节目儿童互动场景" width="800" height="500" loading="lazy">
+            <span class="live-tag">直播中</span>
+          </div>
+          <div class="program-body">
+            <h3>小小探索家</h3>
+            <p>面向学龄儿童的科普与自然观察节目，短时长高信息量，家长可开启时长提醒安心观看。</p>
+            <div class="program-meta">
+              <span>生活少儿</span>
+              <button class="like-btn" type="button" aria-label="为小小探索家点赞">♥ <b>869</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的频道，试试换个关键词，比如“新闻”“体育”或“剧场”。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">Latest Updates</div>
+        <h2 id="newsTitle">橙色TV官网资讯动态</h2>
+        <p>平台更新、频道上线与节目排播调整，都会在这里第一时间同步给观众。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item reveal">
+            <h3>橙色TV官网升级多清晰度自适应播放</h3>
+            <p>新版播放器支持在720P与1080P之间平滑切换，网络带宽变化时无需手动调整即可保持画面连续。同时优化起了播放启动速度，网页端首帧等待时间进一步缩短，移动网络环境下也更容易稳定观看。</p>
+            <div class="meta"><b>平台更新</b><span>2026年11月28日</span></div>
+          </article>
+          <article class="news-item reveal">
+            <h3>体育频道新增两项赛事直播与回看</h3>
+            <p>橙色TV体育频道新增足球与羽毛球赛事直播场次，赛后24小时内提供完整回看与精彩集锦。赛事日历同步上线，观众可提前预约并开启开播提醒，减少错过关键场次的可能。</p>
+            <div class="meta"><b>频道上线</b><span>2026年11月19日</span></div>
+          </article>
+          <article class="news-item reveal">
+            <h3>影视剧场片单调整：经典电影单元上线</h3>
+            <p>午夜剧场新增经典电影单元，每周固定时间排播影史名作与修复版影片，配套字幕与背景导览内容。片单页面可按年份与类型查看，方便影迷提前规划观看时间。</p>
+            <div class="meta"><b>节目排播</b><span>2026年11月6日</span></div>
+          </article>
+          <article class="news-item reveal">
+            <h3>橙色TV官网账号体系支持观看进度跨端续播</h3>
+            <p>同一账号在不同设备登录后，节目观看进度、收藏片单与订阅频道将自动同步。用户在电视端观看到一半的节目，可在手机或网页端从断点继续播放，不必重新寻找位置。</p>
+            <div class="meta"><b>功能优化</b><span>2026年10月24日</span></div>
+          </article>
+        </div>
+        <aside class="aside-box reveal" aria-labelledby="hotTitle">
+          <h3 id="hotTitle">本周热度榜</h3>
+          <p>按观看时长与收藏量综合统计的频道排行，每周更新。</p>
+          <ol>
+            <li>越位时刻 · 体育赛事直播</li>
+            <li>午夜剧场 · 影视剧场</li>
+            <li>橙色新闻速递 · 新闻资讯</li>
+            <li>光影收藏馆 · 影视解说</li>
+            <li>小橘子厨房 · 生活少儿</li>
+          </ol>
+          <button class="btn btn-primary aside-btn" type="button" id="copyLinkBtn">复制官网链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">How to Watch</div>
+        <h2 id="guideTitle">橙色TV官网观看指南</h2>
+        <p>无论用电脑网页、手机还是电视，都可以快速进入橙色TV官网开始观看。下面是常见的使用步骤与建议。</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">1️⃣</div>
+          <h3>打开网页端观看</h3>
+          <p>在浏览器地址栏进入橙色TV官网，选择想看的直播频道或节目即可开始播放。网页端无需安装插件，关闭页面后可在观看记录里快速找回上次的内容。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">2️⃣</div>
+          <h3>移动端与电视端登录</h3>
+          <p>使用手机或电视端登录同一账号，即可同步收藏与播放进度。手机端建议使用稳定的无线网络，电视端可通过投屏方式将网页画面放大到客厅大屏。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">3️⃣</div>
+          <h3>清晰度与网络建议</h3>
+          <p>如出现短暂缓冲，可先切换清晰度再重试播放。体育直播与高清影片建议使用高速网络；移动数据环境可适当降低清晰度，以保证连续播放体验。</p>
+        </article>
+      </div>
+
+      <div class="cta-band reveal" style="margin-top:2.6rem">
+        <div>
+          <h2>现在就开始你的橙色TV观看体验</h2>
+          <p>直播、回看、片单与预约全部集中在一个入口，注册后即可同步收藏与观看记录。橙色TV官网持续优化播放与内容组织，让好节目更容易被找到。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" type="button" id="ctaWatchBtn">免费注册观看</button>
+          <a class="btn btn-outline-light" href="#programs">查看热播频道</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head reveal" style="margin-left:auto;margin-right:auto;text-align:center">
+        <div class="sec-kicker">FAQ</div>
+        <h2 id="faqTitle">关于橙色TV官网的常见问题</h2>
+        <p>关于观看、账号与回看的高频疑问，先看这里。</p>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">橙色TV官网需要下载客户端吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。直接在浏览器访问橙色TV官网即可观看直播与回看，网页端无需安装插件。若希望在电视或移动端获得更稳定的体验，也可以选择对应客户端并使用同一账号登录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">错过的直播节目还能看吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。橙色TV大部分新闻、体育与剧场栏目提供回看服务，节目结束后会在频道与片单中保留一段时间。开启开播提醒和收藏也能帮助你在节目上线后第一时间收到提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同一账号可以在多台设备上使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>同一账号支持在手机、平板、电脑与电视端登录并同步收藏和观看进度。为避免同时播放占用带宽，部分清晰度下的并发播放数量有限制，超出时会提示切换设备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放时出现卡顿该怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先检查网络连接是否稳定，可尝试刷新页面或手动降低清晰度。如果同一时段多条线路都出现波动，播放器会自动切换到备用线路；仍无法解决时可通过页面反馈提交问题，我们会记录并回访处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何管理收藏和订阅的频道？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在频道卡片与节目详情页点击爱心即可加入收藏，再次点击可取消。收藏与订阅内容会在个人中心集中展示，支持按分类查看和排序，方便你在常看的频道之间快速切换。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none"><path d="M18 14h28a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z" fill="#fff"/><path d="M27 24l14 8-14 8V24z" fill="#f26522"/></svg>
+          </span>
+          <span>橙色<em>TV</em>官网</span>
+        </a>
+        <p>橙色TV官网是在线直播平台官方入口，提供频道直播、节目回看、精选片单与多端同步观看服务，让直播与好节目触手可及。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#programs">热播频道</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>节目分类</h4>
+        <ul>
+          <li><a href="#programs">新闻资讯频道</a></li>
+          <li><a href="#programs">体育赛事直播</a></li>
+          <li><a href="#programs">影视剧场片单</a></li>
+          <li><a href="#programs">生活少儿栏目</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 橙色TV官网 · 保留所有权利</span>
+      <span><a href="#top">回到页面顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab" aria-label="快捷操作">
+  <button type="button" id="shareBtn" title="分享页面" aria-label="分享页面">🔗</button>
+  <button type="button" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(a){a.removeAttribute('aria-current');});
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索与分类筛选 ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var programs = Array.prototype.slice.call(document.querySelectorAll('.program'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    programs.forEach(function(p){
+      var catMatch = (activeFilter === 'all') || (p.dataset.cat === activeFilter);
+      var nameMatch = !kw || p.dataset.name.toLowerCase().indexOf(kw) > -1 || p.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = catMatch && nameMatch;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+    if(kw.length > 1 && visible === 0){
+      showToast('未找到“' + kw + '”相关频道');
+    }
+  }
+
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filters.forEach(function(b){ b.classList.remove('is-active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-selected','true');
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已为这个频道点赞');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('is-open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        if(it !== item){
+          it.classList.remove('is-open');
+          it.querySelector('.faq-a').style.maxHeight = '0px';
+          it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(open){
+        item.classList.remove('is-open');
+        panel.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('is-open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    copyText(window.location.href, '官网链接已复制');
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+      showToast('已唤起系统分享面板');
+    }else{
+      copyText(url, '分享链接已复制，快发给朋友吧');
+    }
+  });
+
+  /* ---------- 立即观看 / 注册入口 ---------- */
+  function watchEntry(){
+    showToast('正在前往橙色TV官网观看入口…');
+    setTimeout(function(){
+      document.getElementById('programs').scrollIntoView({behavior:'smooth'});
+    }, 400);
+  }
+  document.getElementById('openAppBtn').addEventListener('click', watchEntry);
+  document.getElementById('ctaWatchBtn').addEventListener('click', watchEntry);
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* ---------- 滚动显现 ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold:0.12, rootMargin:'0px 0px -40px 0px' });
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['top','features','programs','news','guide','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var navObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          nav.querySelectorAll('a').forEach(function(a){
+            a.removeAttribute('aria-current');
+            if(a.getAttribute('href') === '#' + en.target.id) a.setAttribute('aria-current','true');
+          });
+        }
+      });
+    }, { threshold:0.2, rootMargin:'-80px 0px -55% 0px' });
+    sections.forEach(function(s){ navObserver.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
