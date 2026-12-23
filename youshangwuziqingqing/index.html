@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优尚舞姿晴晴_成人中国舞教学_古典舞基训与成品舞课程</title>
+<meta name="description" content="优尚舞姿晴晴专注成人中国舞与古典舞教学，提供零基础基训、成品舞排练、身韵水袖与舞台作品解析，线上线下同步开课。">
+<meta name="keywords" content="优尚舞姿晴晴,中国舞教学,古典舞基训,成人舞蹈培训,成品舞课程,身韵水袖">
+<meta name="author" content="优尚舞姿晴晴">
+<meta property="og:title" content="优尚舞姿晴晴｜成人中国舞教学与古典舞基训">
+<meta property="og:description" content="从零基础到舞台作品，优尚舞姿晴晴带你用中国舞找到身体的语言。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7c4bd8;
+  --brand-deep:#4b2a9c;
+  --brand-soft:#efe8fd;
+  --accent:#e0607e;
+  --accent-soft:#fdeef2;
+  --ink:#1e1b2e;
+  --ink-2:#4a4560;
+  --ink-3:#7a7590;
+  --line:#e3dff0;
+  --bg:#faf8ff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(75,42,156,.10);
+  --shadow-hover:0 18px 42px rgba(75,42,156,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,248,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:conic-gradient(from 210deg,var(--brand),var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(124,75,216,.35);
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:.25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main a.current{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;
+}
+@media(max-width:900px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main.open{max-height:520px}
+  nav.main ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem}
+  nav.main a{padding:.75rem .9rem;border-radius:12px}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 12% 0%,#eadffd 0%,transparent 60%),
+    radial-gradient(900px 460px at 92% 20%,#fde6ee 0%,transparent 62%),
+    linear-gradient(180deg,#f6f1ff 0%,#faf8ff 100%);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.pill{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:0 4px 14px rgba(75,42,156,.08);
+}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3.05rem);
+  line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:-.5px;
+  color:var(--brand-deep);
+}
+h1 span{color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 12px 26px rgba(124,75,216,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(124,75,216,.44)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-art{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow);
+  aspect-ratio:4/3;background:#e8defc;
+}
+.hero-art img{width:100%;height:100%;object-fit:cover}
+.hero-art .badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(30,27,46,.72);color:#fff;backdrop-filter:blur(6px);
+  padding:.5rem .9rem;border-radius:12px;font-size:.82rem;
+}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.9rem;margin-top:2.2rem}
+.stat{background:#fff;border-radius:14px;padding:.9rem 1rem;border:1px solid var(--line);transition:.25s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--ink-3);font-size:.82rem}
+
+/* ---------- section common ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:56em;margin-bottom:2rem}
+.eyebrow{
+  font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);font-weight:800;
+}
+h2{font-size:clamp(1.5rem,3.2vw,2.15rem);line-height:1.3;margin:.4rem 0 .7rem;color:var(--brand-deep)}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem;color:var(--ink)}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:0;border-radius:var(--radius);
+  background:linear-gradient(140deg,rgba(124,75,216,.06),transparent 55%);
+  opacity:0;transition:opacity .3s;pointer-events:none;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#d6c8f7}
+.card:hover::after{opacity:1}
+.card .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.card p{color:var(--ink-2);font-size:.95rem;margin:.4rem 0 0}
+
+/* ---------- course list ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.88rem;color:var(--ink-2);transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.course{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.course:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.course .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eee6fb}
+.course .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.course:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);
+  color:var(--brand-deep);font-size:.76rem;font-weight:700;padding:.24rem .64rem;border-radius:999px;
+}
+.course .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.course .meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap}
+.course p{color:var(--ink-2);font-size:.93rem;margin:0}
+.course .foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.88rem;
+  padding:.34rem .8rem;border-radius:999px;background:var(--accent-soft);color:#b8395c;font-weight:600;
+  transition:.2s;
+}
+.like-btn:hover{background:#fbdde5}
+.like-btn.liked{background:var(--accent);color:#fff}
+.fav-btn{
+  margin-left:auto;font-size:.85rem;color:var(--ink-3);
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .78rem;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.fav-btn.saved{background:var(--brand-soft);border-color:#c9b6f5;color:var(--brand-deep);font-weight:600}
+.empty{color:var(--ink-3);padding:1.4rem 0;display:none}
+
+/* ---------- search ---------- */
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.7rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  transition:.2s;
+}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(124,75,216,.12);outline:none}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem 1.4rem;
+  position:relative;transition:.25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;margin-bottom:.8rem;
+}
+.step p{color:var(--ink-2);font-size:.94rem;margin:.3rem 0 0}
+
+/* ---------- story split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.quote{
+  border-left:4px solid var(--accent);padding:.7rem 1.1rem;margin:1.3rem 0 0;
+  background:var(--accent-soft);border-radius:0 14px 14px 0;color:#7a2740;font-size:.95rem;
+}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem}
+.timeline li{
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+}
+.timeline b{color:var(--brand);font-size:.9rem;white-space:nowrap}
+.timeline span{color:var(--ink-2);font-size:.93rem}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:56em}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa h3{margin:0}
+.qa button{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.qa button:hover{background:var(--brand-soft)}
+.qa .sign{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .3s}
+.qa.open .sign{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-2);font-size:.94rem}
+.qa.open .ans{max-height:320px}
+.qa .ans p{margin:0;padding:0 1.2rem 1.1rem}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 58%,#9a5cf5);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 24px 50px rgba(75,42,156,.28);
+}
+@media(max-width:820px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:#e6dcff;margin:.2rem 0 1.2rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-deep);border-color:transparent}
+@media(max-width:820px){.cta-band{text-align:left}}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.94rem}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start;color:#efe9ff}
+.contact-list strong{color:#fff}
+
+/* ---------- footer ---------- */
+footer.site{background:#191634;color:#c9c3e0;padding:3rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9a94b8;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 12px 26px rgba(124,75,216,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e1b2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 14px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="优尚舞姿晴晴 首页">
+      <span class="mark">舞</span>优尚舞姿晴晴
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="current">品牌简介</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#flow">课堂流程</a></li>
+        <li><a href="#teacher">晴晴老师</a></li>
+        <li><a href="#qa">常见问题</a></li>
+        <li><a href="#join">预约试舞</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i></i>成人中国舞 · 古典舞身韵 · 第 9 期秋季招生中</span>
+        <h1 id="hero-title">优尚舞姿晴晴，把中国舞的<span>气息与情绪</span>教给每一位想跳舞的大人</h1>
+        <p class="lead">以古典舞基训、身韵水袖与成品舞排练为主线，优尚舞姿晴晴用系统化的分阶课程，帮助零基础成人从站姿、呼吸、圆场步一步步走进舞台。小班教学、录像复盘、线上线下同步，让每一次下腰与转身都有据可循。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">预约一次体验课</a>
+          <a class="btn btn-ghost" href="#courses">查看课程体系</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12</b><small>年一线教学经验</small></div>
+          <div class="stat"><b>2400+</b><small>累计带教学员</small></div>
+          <div class="stat"><b>18</b><small>原创成品舞作品</small></div>
+          <div class="stat"><b>96%</b><small>学员续报率</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=1200&q=80" alt="优尚舞姿晴晴古典舞课堂中舞者舒展手臂的侧身定格">
+        <span class="badge">晴晴老师课堂实录 · 水袖起范儿</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="alt" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2 id="intro-title">优尚舞姿晴晴，是一间为成人而设的中国舞空间</h2>
+        <p>很多人以为中国舞属于童年，属于专业院校。优尚舞姿晴晴认为，身体的记忆不挑年龄，姿势可以被重新校准，情绪可以被重新调动。品牌以“先练体系、再练作品、最后练状态”为路径，把古典舞基训拆解成成年人能够坚持的节奏，让舞蹈回到生活里。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">功</div>
+          <h3>分阶基本功体系</h3>
+          <p>从开肩、耗腿、压脚背到腰部柔韧，按能力而非年龄分组。优尚舞姿晴晴用一套可视化进度表记录每节课的进展，避免无效重复与盲目掰腿。</p>
+        </article>
+        <article class="card">
+          <div class="ico">韵</div>
+          <h3>身韵与气韵训练</h3>
+          <p>提沉、冲靠、含腆、旁移，这些古典舞的呼吸方式会被拆成单点练习，再组合成短句。晴晴老师强调“先有气息，后有动作”，让舞蹈从模仿变成表达。</p>
+        </article>
+        <article class="card">
+          <div class="ico">作</div>
+          <h3>成品舞作品孵化</h3>
+          <p>每个学期打磨一支完整作品，从音乐分析、队形设计到服装搭配全程参与。优尚舞姿晴晴的成品舞课程不止教动作，更教学生如何在镜头和舞台上呈现。</p>
+        </article>
+        <article class="card">
+          <div class="ico">录</div>
+          <h3>课后录像复盘</h3>
+          <p>每节课结束提供练习片段与问题清单，学员可在小顺序号内回看自己。对比首课与阶段课的录像，身体变化被清晰呈现，坚持因此有了依据。</p>
+        </article>
+        <article class="card">
+          <div class="ico">场</div>
+          <h3>小型舞台实践</h3>
+          <p>每季度组织一次线下展演，场地不追求宏大，但灯光与机位完整。优尚舞姿晴晴希望学员在真实观众面前完成一次完整的起、承、转、合。</p>
+        </article>
+        <article class="card">
+          <div class="ico">伴</div>
+          <h3>长期陪伴式社群</h3>
+          <p>班级群内每日打卡、每周答疑，晴晴老师会针对视频指出具体问题。社群同时承担作品分享与约练功能，让学习不再是一次性的消费。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Courses</span>
+        <h2 id="courses-title">课程体系：从零基础基训到成品舞作品</h2>
+        <p>优尚舞姿晴晴的课程按“基础—进阶—作品”三段推进，可按自身时间选择每周一到三次的频率。下面是我们本季开放的主要班型，支持按方向筛选。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索课程，例如：水袖、基训、成品舞" aria-label="搜索课程">
+        <button class="btn btn-ghost" type="button" id="clearSearch">清空</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="课程方向筛选">
+        <button class="chip active" data-filter="all">全部课程</button>
+        <button class="chip" data-filter="basic">古典舞基训</button>
+        <button class="chip" data-filter="shenyun">身韵水袖</button>
+        <button class="chip" data-filter="work">成品舞作品</button>
+        <button class="chip" data-filter="online">线上陪练</button>
+      </div>
+
+      <div class="course-grid" id="courseGrid">
+        <article class="course" data-cat="basic" data-key="古典舞基训 零基础 开肩 耗腿 站姿">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518600506278-4e8ef466b810?auto=format&fit=crop&w=900&q=80" alt="零基础古典舞基训课堂上学员练习站姿与手臂延伸">
+            <span class="tag">古典舞基训</span>
+          </div>
+          <div class="body">
+            <h3>零基础基训入门班</h3>
+            <div class="meta"><span>每周 2 次</span><span>每节 75 分钟</span></div>
+            <p>从站姿、脚位、手位开始，配套开肩耗腿与核心激活。适合从未接触中国舞的成人，也适合想纠正体态的上班族。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="128">♡ 128</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="basic" data-key="古典舞基训 进阶 把上 控制 技术技巧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=80" alt="进阶古典舞基训课把杆练习中的控制与延伸">
+            <span class="tag">古典舞基训</span>
+          </div>
+          <div class="body">
+            <h3>进阶控制与跳转技巧</h3>
+            <div class="meta"><span>每周 2 次</span><span>每节 90 分钟</span></div>
+            <p>把上控制、单一舞姿与小跳组合训练，逐步过渡到转身留头与落地缓冲。建议完成入门班或具备一年以上训练经历者参加。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="96">♡ 96</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="shenyun" data-key="身韵 水袖 提沉 冲靠 气韵 圆场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=80" alt="身韵水袖练习中舞者甩袖与转身的瞬间">
+            <span class="tag">身韵水袖</span>
+          </div>
+          <div class="body">
+            <h3>身韵与气韵专题课</h3>
+            <div class="meta"><span>每周 1 次</span><span>每节 80 分钟</span></div>
+            <p>围绕提沉冲靠、含腆旁移展开，用 8 节课建立呼吸与动作的连接，为成品舞提供稳定的“韵”的底盘。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="212">♡ 212</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="shenyun" data-key="水袖 绸扇 甩袖 长绸 道具 身韵">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=80" alt="长绸与绸扇道具训练中的水袖起范儿动作">
+            <span class="tag">身韵水袖</span>
+          </div>
+          <div class="body">
+            <h3>水袖与长绸道具训练</h3>
+            <div class="meta"><span>每周 1 次</span><span>每节 80 分钟</span></div>
+            <p>从收袖、出袖、抖袖到缠头、抛袖，训练手臂力量与道具控制。优尚舞姿晴晴会同步讲解袖法背后的古典美学。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="143">♡ 143</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="work" data-key="成品舞 编舞 舞台 作品 排练 队形">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=900&q=80" alt="成品舞排练中学员在镜前完成队形变化">
+            <span class="tag">成品舞作品</span>
+          </div>
+          <div class="body">
+            <h3>成品舞季度孵化营</h3>
+            <div class="meta"><span>每季 12 节</span><span>含一次展演</span></div>
+            <p>一个季度打磨一支完整作品，覆盖音乐分析、段落处理、队形编排与舞台走位，结课进行线下展演并录制正式视频。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="187">♡ 187</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-cat="online" data-key="线上 陪练 直播 录像 打卡 远程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=80" alt="线上陪练课程中老师通过屏幕指导学员的动作细节">
+            <span class="tag">线上陪练</span>
+          </div>
+          <div class="body">
+            <h3>线上小班陪练课</h3>
+            <div class="meta"><span>每周 1 次</span><span>每节 60 分钟</span></div>
+            <p>面向异地与时间不固定的学员，直播带练基训与身韵短句，课后上传练习视频由老师逐一点评。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-count="76">♡ 76</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint">没有找到匹配的课程，换个关键词试试，或直接预约时间让老师帮你规划。</p>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section id="flow" class="alt" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Method</span>
+        <h2 id="flow-title">一堂课的完整流程：从唤醒身体到收束气息</h2>
+        <p>优尚舞姿晴晴的课堂节奏被拆成四个阶段。每个阶段都有明确目标与对应时长，让成人学员在注意力最集中的时间里完成最有效的训练。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>热身唤醒 · 15 分钟</h3>
+          <p>关节活动、呼吸导入与脊柱逐节卷动。重点是让久坐的身体重新找到重心，同时避免冷肌肉直接拉伸造成的拉伤。</p>
+        </article>
+        <article class="step">
+          <h3>基训核心技术 · 25 分钟</h3>
+          <p>把上或把下的小组合，围绕一个核心能力反复打磨。晴晴老师会控制练习量，宁可少而准确，也不做模糊的重复。</p>
+        </article>
+        <article class="step">
+          <h3>身韵与短句 · 20 分钟</h3>
+          <p>把气息与动作绑定，完成一个 8 拍左右的短句。这一段是优尚舞姿晴晴课堂里最容易让人忘记时间的部分，也是作品感的来源。</p>
+        </article>
+        <article class="step">
+          <h3>录像复盘与收束 · 15 分钟</h3>
+          <p>分组拍摄当堂成果并即时回看，老师标出需要修正的两个重点，最后以缓慢的呼吸与拉伸收束，避免兴奋状态下匆忙离场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHER -->
+  <section id="teacher" aria-labelledby="teacher-title">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=1100&q=80" alt="晴晴老师在排练厅示范古典舞手臂与头部的方向关系">
+        </figure>
+        <div>
+          <span class="eyebrow">Teacher</span>
+          <h2 id="teacher-title">晴晴老师：把专业语言翻译成成年人听得懂的话</h2>
+          <p>晴晴出身舞蹈表演方向，系统学习中国古典舞身韵与汉唐舞，后长期从事成人舞蹈教学。她发现成人学员最大的障碍往往不是柔韧度，而是“不敢放松”与“不知道自己哪里错”。因此优尚舞姿晴晴的课堂上会大量使用对照示范、手位触觉提示与慢速拆解，让抽象的身体感受变得具体。</p>
+          <p>她的教学有三个坚持：动作必须能被说清楚，错误必须能被指出来，进步必须能被看见。</p>
+          <ul class="timeline">
+            <li><b>2014</b><span>开始接触成人舞蹈教学，主攻古典舞基训课堂</span></li>
+            <li><b>2017</b><span>建立分阶基训体系，把柔韧训练拆解为可打卡的模块</span></li>
+            <li><b>2020</b><span>开设线上小班陪练，形成线上线下同步的双轨模式</span></li>
+            <li><b>2023</b><span>推出季度成品舞孵化营，累计完成 18 支原创作品</span></li>
+            <li><b>2026</b><span>优尚舞姿晴晴进入第 9 季招生，新增水袖道具专题课程</span></li>
+          </ul>
+          <p class="quote">“中国舞不是把人掰成某种样子，而是让人知道自己身体里还有多少可以舒展的地方。我一直希望学员走出教室时，肩膀是松的，眼神是稳的。”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QA -->
+  <section id="qa" class="alt" aria-labelledby="qa-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="qa-title">常见问题：关于优尚舞姿晴晴的报名与学习</h2>
+        <p>以下是学员咨询频率最高的问题，点击可展开查看。若仍有疑问，可在页面底部预约时段，我们会先了解你的基础再推荐班型。</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="qa open">
+          <h3><button type="button" aria-expanded="true">完全没有舞蹈基础，能跟上吗？<span class="sign">+</span></button></h3>
+          <div class="ans"><p>可以。零基础入门班的设计前提就是“没有基础”。前四周以体态、呼吸和基础脚位为主，不追求幅度，重点是让身体建立正确的发力顺序。优尚舞姿晴晴会在开班前做一次简短评估，帮助安排合适的班次。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">身体比较硬，需要提前自己练柔韧吗？<span class="sign">+</span></button></h3>
+          <div class="ans"><p>不需要。柔韧是训练的结果而不是入场券。课堂会在充分热身后进行循序渐进的开肩与压腿，并强调呼吸配合。自行强行拉伸反而容易受伤，建议把柔韧练习交给课堂节奏。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">一周只有一节课，进度会不会太慢？<span class="sign">+</span></button></h3>
+          <div class="ans"><p>每周一次同样可以取得稳定进步，关键在于课后是否完成 10 到 15 分钟的短时练习。优尚舞姿晴晴为每个班型提供课后练习清单，内容控制在两到三个动作，方便在通勤或睡前完成。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">线上课的效果和线下有差别吗？<span class="sign">+</span></button></h3>
+          <div class="ans"><p>线上课更适合身韵、呼吸与短句练习，基训中的触觉提示与器械辅助仍需线下完成。我们的建议是线下打基础、线上做保持，两者结合效果最好，异地学员可先从线上陪练开始。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">成品舞孵化营一定要参加展演吗？<span class="sign">+</span></button></h3>
+          <div class="ans"><p>展演不是硬性要求，但强烈建议参加。舞台经验会显著改变动作的稳定性与情绪表达。若时间确实冲突，可选择只完成排练与录像，同样会得到完整作品的录制版本。</p></div>
+        </div>
+        <div class="qa">
+          <h3><button type="button" aria-expanded="false">需要准备什么服装和装备？<span class="sign">+</span></button></h3>
+          <div class="ans"><p>初学阶段以贴身、有弹性的练功服为主，方便老师观察身体线条；鞋子可选软底练功鞋或舞蹈袜。水袖与长绸专题会提供公用道具，个人也可自行购买便于长期练习。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">预约一次体验课，先和晴晴老师见个面</h2>
+          <p>体验课会先做基础评估，再带你完成一段完整的热身与短句练习。名额按小班设置，每场不超过十人，请在预约时简单说明你的练习经历与想要达到的状态。</p>
+          <div class="hero-actions" style="margin-top:0">
+            <a class="btn btn-ghost" href="#courses">先看看课程</a>
+            <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><strong>线下课堂：</strong>用于开展小班基训与成品舞排练</li>
+          <li><strong>线上课堂：</strong>直播带练与课后录像点评</li>
+          <li><strong>开课时间：</strong>工作日夜间与周末全天均有班次</li>
+          <li><strong>咨询方式：</strong>通过页面社群入口登记，老师会先了解你的基础</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>优尚舞姿晴晴</h4>
+        <p style="font-size:.9rem;margin:0;color:#b6afd0">成人中国舞与古典舞教学，专注基训、身韵与成品舞作品的长期陪伴。</p>
+      </div>
+      <div>
+        <h4>课程导航</h4>
+        <ul>
+          <li><a href="#courses">古典舞基训</a></li>
+          <li><a href="#courses">身韵水袖专题</a></li>
+          <li><a href="#courses">成品舞孵化营</a></li>
+          <li><a href="#courses">线上小班陪练</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#flow">课堂流程</a></li>
+          <li><a href="#teacher">晴晴老师</a></li>
+          <li><a href="#qa">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>学习提示</h4>
+        <ul>
+          <li>课前两小时避免大量进食</li>
+          <li>练习以呼吸为先，量力而行</li>
+          <li>课后拉伸与记录同样重要</li>
+          <li>坚持每周一次，身体会给答案</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 优尚舞姿晴晴 · 成人中国舞教学</span>
+      <span>古典舞基训 · 身韵水袖 · 成品舞作品</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "优尚舞姿晴晴",
+  "description": "成人中国舞与古典舞教学机构，提供古典舞基训、身韵水袖、成品舞作品与线上陪练课程。",
+  "url": "https://example.com/",
+  "areaServed": "中国",
+  "teaches": ["中国舞", "古典舞基训", "身韵水袖", "成品舞"],
+  "founder": {
+    "@type": "Person",
+    "name": "晴晴",
+    "jobTitle": "中国舞教师"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('current', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 课程筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var courses = Array.prototype.slice.call(document.querySelectorAll('.course'));
+  var input = document.getElementById('searchInput');
+  var empty = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    courses.forEach(function(c){
+      var okCat = activeFilter === 'all' || c.dataset.cat === activeFilter;
+      var okKw = !kw || (c.dataset.key + ' ' + c.textContent).toLowerCase().indexOf(kw) > -1;
+      var show = okCat && okKw;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      ch.classList.add('active');
+      activeFilter = ch.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    input.value = '';
+    applyFilter();
+    input.focus();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '✓ 已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，可在我的课程中查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faq .qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给想一起学舞的朋友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享给想一起学舞的朋友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 窗口尺寸变化时关闭移动导航 */
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 900 && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+})();
+</script>
+</body>
+</html>
